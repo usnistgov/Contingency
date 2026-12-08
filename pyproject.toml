@@ -1,6 +1,6 @@
 [project]
 name = "contingency-tools"
-version = "0.2.4"
+version = "0.3.0"
 description = "Fast, vectorized metrology with binary contingency counts."
 readme = "README.md"
 authors = [
@@ -69,8 +69,6 @@ build-backend = "uv_build"
 [dependency-groups]
 dev = [
     "beartype>=0.22.5",
-    "coconut-develop[kernel]>=3.1.2.post0.dev7",
-    "cpyparsing>=2.4.7.2.4.3",
     "hypothesis[numpy]>=6.148.1",
     "ipykernel>=7.1.0",
     "mkdocstrings-python>=2.0.1",
